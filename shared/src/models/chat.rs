@@ -1,4 +1,4 @@
-use crate::models::Message;
+use super::Message;
 
 pub struct Chat{
 	id :u32,
